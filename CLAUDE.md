@@ -98,3 +98,9 @@ Add or update the row in the same change as the folder.
 | --- | --- | --- |
 | `ai-adoption` | 001 | AI adoption in an organization: why staff resist (fear of losing jobs, doubt that AI works well). |
 | `ai-adoption` | 002–004 | AI adoption for developers, step by step: AI breaking old code (context, tests) → test scenarios belong to the developer, AI implements → the developer's role after AI is accountability for what ships. |
+| `code-visualization` | 005–006 | Tools that draw a codebase so people can understand it: GitDiagram (website), Archify (agent skill + CLI). One article per tool. |
+| `ai-code-context` | 007–009 | Tools that give an AI agent context about a codebase, from simple to rich: Gitingest (repo → text digest), Graphify (knowledge graph), codebase-memory-mcp (persistent graph over MCP). One article per tool. |
+
+A tool article may grow into several parts. Additional parts get the next free global number,
+keep the same series tag, and use a topic slug that names the tool and the part
+(for example `0NN-ai-code-context-graphify-part-2`).
