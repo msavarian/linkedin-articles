@@ -4,6 +4,7 @@
 
 - [What this repo is](#what-this-repo-is)
 - [Who writes what](#who-writes-what)
+- [Scope: personal use, not the organization](#scope-personal-use-not-the-organization)
 - [Folder naming](#folder-naming)
 - [Folder contents](#folder-contents)
 - [English and Persian files](#english-and-persian-files)
@@ -25,6 +26,12 @@ folder with its text files and images. This repo has nothing to do with any empl
   **Brief**: the idea and the points it should cover, taken from what the author said. Mark it
   with the line `✍️ This is only the brief. I write the article text myself.`
 - Do not invent points, claims, or examples the author did not give.
+
+## Scope: personal use, not the organization
+
+Apart from article 001, the series are about a **developer's personal use of AI**. Organization-level
+AI adoption is a separate subject and is out of scope. At most, an article may end with a short
+note that the approach differs inside an organization.
 
 ## Folder naming
 
@@ -100,6 +107,7 @@ Add or update the row in the same change as the folder.
 | `ai-adoption` | 002–004 | AI adoption for developers, step by step: AI breaking old code (context, tests) → test scenarios belong to the developer, AI implements → the developer's role after AI is accountability for what ships. |
 | `code-visualization` | 005–006 | Tools that draw a codebase so people can understand it: GitDiagram (website), Archify (agent skill + CLI). One article per tool. |
 | `ai-code-context` | 007–009 | Tools that give an AI agent context about a codebase, from simple to rich: Gitingest (repo → text digest), Graphify (knowledge graph), codebase-memory-mcp (persistent graph over MCP). One article per tool. |
+| `ai-code-review` | 010–012 | AI code review in a developer's own GitHub work: the tools (Gemini, Copilot, Claude) → review focused on security → review as a guard on database migrations. |
 
 A tool article may grow into several parts. Additional parts get the next free global number,
 keep the same series tag, and use a topic slug that names the tool and the part
