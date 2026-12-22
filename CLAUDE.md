@@ -33,6 +33,11 @@ Apart from article 001, the series are about a **developer's personal use of AI*
 AI adoption is a separate subject and is out of scope. At most, an article may end with a short
 note that the approach differs inside an organization.
 
+The audience is **every developer, anywhere**, not the author's colleagues. Use only public tools,
+products and services any developer can access (e.g. Claude Code, Cursor, Copilot, Context7,
+public skills and plugins). Never mention or suggest the author's employer's internal services,
+hosts, repos or in-house tools, not even as examples.
+
 ## Folder naming
 
 ```text
@@ -108,6 +113,7 @@ Add or update the row in the same change as the folder.
 | `code-visualization` | 005–006 | Tools that draw a codebase so people can understand it: GitDiagram (website), Archify (agent skill + CLI). One article per tool. |
 | `ai-code-context` | 007–009 | Tools that give an AI agent context about a codebase, from simple to rich: Gitingest (repo → text digest), Graphify (knowledge graph), codebase-memory-mcp (persistent graph over MCP). One article per tool. |
 | `ai-code-review` | 010–012 | AI code review in a developer's own GitHub work: the tools (Gemini, Copilot, Claude) → review focused on security → review as a guard on database migrations. |
+| `ai-coding-agents` | 013–019 | Working with AI coding agents day to day: model vs harness → one AGENTS.md with redirects → public MCP servers (Context7, …) → skills and plugins (e.g. UI) → subagents → workflows and routines → guardrails. |
 
 A tool article may grow into several parts. Additional parts get the next free global number,
 keep the same series tag, and use a topic slug that names the tool and the part
